@@ -1,0 +1,22 @@
+# Front-end Framework
+
+## Directions
+* Implement a front-end framework, such as React, Angular, Vue.js, etc.
+* This is to be hosted on a cloud-based server (not local)
+
+## Proof of Completion
+
+### Implement a front-end framework, such as React, Angular, Vue.js, etc.
+
+| Description | Images |
+|-------------| ------ |
+| Front-end framework implemented: [Vite + Lit](https://vite.dev/) <br><br> Image is of package.json file in webapp files, showing `lit` as a dependency, and `vite` as a devDependency | ![image](https://github.com/user-attachments/assets/daed6d04-0d8d-47b3-833c-27ceba88812a)|
+
+### This is to be hosted on a cloud-based server (not local)
+
+* WILL ADD IMAGE OF WEBSITE BEING HOSTED ON WEB, PLUS VERCEL DASHBOARD AS PROOF OF BEING HOSTED ON CLOUD BASED SERVER FOR WEB ACCESS
+
+# Use of Git and GitHub
+
+## Proof of Completion
+* Will add images adding & committing with Git, then pushing to GitHub, plus screenshot of GitHub repo, plus Vercel deploy command to show that GitHub is being used as a cloud service to hold the code, but include explanation that for security reasons we have to deploy to Vercel separately because of the server files (which should not be public)
