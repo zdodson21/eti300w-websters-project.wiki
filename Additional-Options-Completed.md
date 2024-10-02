@@ -16,7 +16,17 @@
 
 * WILL ADD IMAGE OF WEBSITE BEING HOSTED ON WEB, PLUS VERCEL DASHBOARD AS PROOF OF BEING HOSTED ON CLOUD BASED SERVER FOR WEB ACCESS
 
+---
+
 # Use of Git and GitHub
 
 ## Proof of Completion
 * Will add images adding & committing with Git, then pushing to GitHub, plus screenshot of GitHub repo, plus Vercel deploy command to show that GitHub is being used as a cloud service to hold the code, but include explanation that for security reasons we have to deploy to Vercel separately because of the server files (which should not be public)
+
+---
+
+# Full Network Diagram of our Solution
+
+## Proof of Completion
+
+* Diagram the local machine that is used to develop the code, then show being pushed to GitHub for file managing, and being deployed to Vercel. From Deployment to Vercel, show that the web app connects to PostgreSQL backend.
