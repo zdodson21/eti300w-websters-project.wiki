@@ -24,6 +24,11 @@
 * The files are on GitHub for cloud version control. **This GitHub repo is part of the proof that Git and GitHub was used.**
 * Will add images adding & committing with Git, then pushing to GitHub, plus screenshot of GitHub repo, plus Vercel deploy command to show that GitHub is being used as a cloud service to hold the code, but include explanation that for security reasons we have to deploy to Vercel separately because of the server files (which should not be public)
 
+| Description | Images |
+| ----------- | ------ |
+| Git adding, commiting, and pushing to GitHub (this took place pretty early on in the project) | ![image](https://github.com/user-attachments/assets/07221bc5-503f-4687-be00-ef0ab0c00bb0) |
+
+
 ---
 
 # Full Network Diagram of our Solution
