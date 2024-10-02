@@ -21,7 +21,7 @@
 # Use of Git and GitHub
 
 ## Proof of Completion
-* The files are on GitHub for cloud version control. This GitHub repo is part of the proof that Git and GitHub was used.
+* The files are on GitHub for cloud version control. **This GitHub repo is part of the proof that Git and GitHub was used.**
 * Will add images adding & committing with Git, then pushing to GitHub, plus screenshot of GitHub repo, plus Vercel deploy command to show that GitHub is being used as a cloud service to hold the code, but include explanation that for security reasons we have to deploy to Vercel separately because of the server files (which should not be public)
 
 ---
