@@ -36,3 +36,8 @@
 ## Proof of Completion
 
 * Diagram the local machine that is used to develop the code (or GitHub codespaces / GitHub can be used to modify some of the code, but may be iffy), then show being pushed to GitHub for file managing, and being deployed to Vercel. From Deployment to Vercel, show that the web app connects to PostgreSQL backend. 
+
+| Diagram Description | Diagram Image |
+| ------------------- | ------------- |
+| Development is completed on a local machine to develop the website. Version control is handled with git, and a GitHub cloud repository is utilized to maintain a cloud "backup" of the version control by using the `git push` command on the local machine. The local machine is also able to deploy the website to Vercel's web hosting servers using the `vercel deploy --prod` command. <br><br> When the end user uses the website, they unknowingly submit an SQL query with the data they provided, sent to a PostgreSQL server using Vercel's API and SQL sanitation (prevents SQL injection). The PostgreSQL server then is able to query the data selected, then provide a response to the end user's machine using JSON, which is interpreted by the code running on the end user machine to render it on the page in the form of HTML tables.| ![network-diagram](https://github.com/user-attachments/assets/e4f4f4dc-9ce0-470f-9d79-748c0be4934a)|
+
