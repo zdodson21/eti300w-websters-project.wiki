@@ -35,7 +35,6 @@
 
 ## Proof of Completion
 
-* Diagram the local machine that is used to develop the code (or GitHub codespaces / GitHub can be used to modify some of the code, but may be iffy), then show being pushed to GitHub for file managing, and being deployed to Vercel. From Deployment to Vercel, show that the web app connects to PostgreSQL backend. 
 
 | Diagram Description | Diagram Image |
 | ------------------- | ------------- |
