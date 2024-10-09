@@ -47,4 +47,6 @@ Note: If we wanted to go purely with a cloud solution, [GitHub Codespaces](https
 | Description | Image |
 | ----------- | ----- |
 | Code running on a local machine using GitHub Codespaces. Codespaces also provides the option to use VSCode in the browser, which would be a fully remote solution | ![image](https://github.com/user-attachments/assets/af3dce30-26bc-4076-9481-461b3f7645a3) |
+| Codespaces running in browser | ![image](https://github.com/user-attachments/assets/51844c96-e399-4013-ae64-6fa9b9a5374d) |
+
 
