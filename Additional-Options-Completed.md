@@ -10,7 +10,7 @@
 
 | Description | Images |
 |-------------| ------ |
-| Front-end framework implemented: [Vite + Lit](https://vite.dev/) <br><br> Image is of package.json file in webapp files, showing `lit` as a dependency, and `vite` as a devDependency | ![image](https://github.com/user-attachments/assets/daed6d04-0d8d-47b3-833c-27ceba88812a)|
+| Front-end framework implemented: [Vite](https://vite.dev/) + [Lit](https://lit.dev/) <br><br> Image is of package.json file in webapp files, showing `lit` as a dependency, and `vite` as a devDependency | ![image](https://github.com/user-attachments/assets/daed6d04-0d8d-47b3-833c-27ceba88812a)|
 
 [Code for frontend framework usage can be seen here](https://github.com/zdodson21/eti300w-websters-project/blob/main/src/access-database.js)
 
