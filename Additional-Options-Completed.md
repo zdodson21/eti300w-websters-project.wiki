@@ -16,7 +16,10 @@
 
 ### This is to be hosted on a cloud-based server (not local)
 
-* WILL ADD IMAGE OF WEBSITE BEING HOSTED ON WEB, PLUS VERCEL DASHBOARD AS PROOF OF BEING HOSTED ON CLOUD BASED SERVER FOR WEB ACCESS
+| Description | Images |
+| ----------- | ------ |
+| Screenshot of web application running in web browser via public URL (in Firefox) | ![image](https://github.com/user-attachments/assets/c11f8162-928b-4388-92a9-5f9114687752) |
+| Screenshot of Vercel dashboard, showing web app information proving site is hosted on a cloud server | ![image](https://github.com/user-attachments/assets/c74b6104-9c94-4236-b33d-5f44982dd706) |
 
 ---
 
@@ -41,7 +44,7 @@
 
 | Diagram Description | Diagram Image |
 | ------------------- | ------------- |
-| Development is completed on a local machine to develop the website. Version control is handled with git, and a GitHub cloud repository is utilized to maintain a cloud "backup" of the version control by using the `git push` command on the local machine. The local machine is also able to deploy the website to Vercel's web hosting servers using the `vercel deploy --prod` command. <br><br> When the end user uses the website, they unknowingly submit an SQL query with the data they provided, sent to a PostgreSQL server using Vercel's API and SQL sanitation (prevents SQL injection). The PostgreSQL server then is able to query the data selected, then provide a response to the end user's machine using JSON, which is interpreted by the code running on the end user machine to render it on the page in the form of HTML tables.| ![network-diagram](https://github.com/user-attachments/assets/e4f4f4dc-9ce0-470f-9d79-748c0be4934a)|
+| Development is completed on a local machine to develop the website. Version control is handled with git, and a GitHub cloud repository is utilized to maintain a cloud "backup" of the version control by using the `git push` command on the local machine. The local machine is also able to deploy the website to Vercel's web hosting servers using the `vercel deploy --prod` command. <br><br> When the end user uses the website, they unknowingly submit an SQL query with the data they provided, sent to a PostgreSQL server using Vercel's API and SQL sanitation (prevents SQL injection). The PostgreSQL server then is able to query the data selected, then provide a response to the end user's machine using JSON, which is interpreted by the code running on the end user machine to render it on the page in the form of HTML tables.| ![network-diagram drawio](https://github.com/user-attachments/assets/8155cb70-1eb7-426e-b712-328c484315f1)|
 
 Note: If we wanted to go purely with a cloud solution, [GitHub Codespaces](https://github.com/features/codespaces) could be used instead of a local machine to manage code, however deployment to Vercel could be questionable unless the Vercel deployment is connected to the GitHub repository to automatically deploy changes.
 | Description | Image |
